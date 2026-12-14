@@ -77,11 +77,10 @@ nav .links a:hover{color:var(--ink)}
    <div class="top"><i></i><i></i><i></i><span>regression-suite · release check</span></div>
    <ul>
     <li><em>✓</em>InfoUniverse SSO login across apps<small>web · android · ios</small></li>
-    <li><em>✓</em>InfoProfile card sharing via QR &amp; link<small>android · ios</small></li>
-    <li><em>✓</em>InfoPhone end-to-end encryption<small>android · ios</small></li>
-    <li><em>✓</em>InfoPhone video call quality<small>android · ios · web</small></li>
-    <li><em>✓</em>InfoDatabox upload &amp; sharing APIs<small>postman</small></li>
-    <li><em>✓</em>InfoContracts e-sign permissions<small>web</small></li>
+    <li><em>✓</em>InfoProfile digital card sharing<small>web · android · ios</small></li>
+    <li><em>✓</em>InfoPhone end-to-end encryption, chat, audio &amp; video calls<small>web · android · ios</small></li>
+    <li><em>✓</em>InfoDatabox upload &amp; sharing APIs<small>web · android · ios</small></li>
+    <li><em>✓</em>InfoContracts e-sign permissions<small>web · android · ios</small></li>
    </ul>
    <div class="bar"><div></div></div>
    <div class="sum">
@@ -116,15 +115,18 @@ nav .links a:hover{color:var(--ink)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
 .card.key{background:linear-gradient(160deg,#1b2a42,#162034);border-color:#2f4566}
 .card h3{font-size:22px}
+.card .hl{font:600 17px/1.3 "Space Grotesk",sans-serif;color:var(--acc);margin-top:-4px}
 .card .what{color:var(--mut);font-size:15px;margin-top:-6px}
+.card .lbl{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:-6px}
 .card ul{margin:0;padding-left:18px;color:#cfd8e6;font-size:15px}
 .card ul li{margin:3px 0}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:13px;padding:3px 10px;border-radius:99px;background:#0e1624;border:1px solid var(--line);color:#b9c6d8}
 .store{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
-.store a{font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:9px;border:1px solid #3a5577;color:var(--ink);min-height:40px;display:inline-flex;align-items:center}
+.store a{font-size:14px;flex:none;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:9px;border:1px solid #3a5577;color:var(--ink);min-height:40px;display:inline-flex;align-items:center}
 .store a:hover{border-color:var(--acc);color:var(--acc)}
 .flag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--hot)}
+#keyGrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))}
 .others{margin-top:34px}
 .others h3{font-size:20px;margin-bottom:14px;color:var(--mut);font-weight:600}
 .others .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
@@ -249,16 +251,16 @@ footer{padding:22px max(5vw,16px);color:var(--mut);font-size:14px;background:var
 <script>
 {
 const key=[
- {n:"InfoProfile",w:"Digital business card and professional networking app",t:["Profile, card sharing (QR & link) and networking features","Functional, UI, regression and API testing","Final pre-launch checks before public releases"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/us/app/infoprofile-digital-card/id6448977711"],["Google Play","https://play.google.com/store/apps/details?id=com.infoProfile.infoProfile"]]},
- {n:"InfoPhone",w:"Secure messenger with encrypted chat, voice and video calls",t:["End-to-end encryption validation","Voice and video calling flows","Call and video quality across devices"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/us/app/infophone-secure-messenger/id6743106801"]]},
- {n:"InfoDatabox",w:"Secure cloud storage application",t:["File upload, download and sharing","Storage management features","UI and API testing with Postman"],p:["Android","iOS","Web"],s:[]},
- {n:"InfoUniverse",w:"Single sign-on (SSO) for every Enso product",t:["Login across all connected apps","Session handling and access checks","Cross-product regression on SSO changes"],p:["Android","iOS","Web"],s:[]}
+ {n:"InfoProfile",w:"Your Digital Identity, Simplified",d:"Replace fragmented profiles, outdated cards, and scattered links with one organised, reliable platform.",t:["Digital card sharing and networking features","Functional, UI, regression and API testing","Final pre-launch checks before public releases"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/in/app/infoprofile-digital-card/id6448977711"],["Google Play","https://play.google.com/store/apps/details?id=com.infoProfile.infoProfile"]]},
+ {n:"InfoPhone",w:"Enhance Everyday Communication",d:"Make every conversation easier with secure, digital-first calling and messaging you can rely on.",t:["End-to-end encryption validation","Chat, audio and video calling flows","Call and video quality across devices"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/us/app/infophone-secure-messenger/id6743106801"],["Google Play","https://play.google.com/store/apps/details?id=com.infophone.app"]]},
+ {n:"InfoDatabox",w:"Secure Cloud Storage",d:"Protect, store, and share files securely with a smart cloud storage in one reliable space.",t:["File upload, download and sharing","Storage management features","UI and API testing with Postman"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/us/app/infodatabox/id6754834912"],["Google Play","https://play.google.com/store/apps/details?id=com.infodatabox.app"]]},
+ {n:"InfoUniverse",w:"One Login for Every Product",d:"Single sign-on (SSO) that connects every Enso product under one secure account.",t:["Login across all connected apps","Session handling and access checks","Cross-product regression on SSO changes"],p:["Android","iOS","Web"],s:[["Website","https://infouniverse.com/"]]}
 ];
 const oth=[
- {n:"InfoContracts",w:"E-signing, document workflows and permissions"},
- {n:"InfoMemo",w:"Email platform"},
- {n:"InfoConverse",w:"Video meetings"},
- {n:"InfoQueries",w:"AI-powered search"}
+ {n:"InfoContracts",w:"Sign Contracts Digitally",d:"Create, sign, and store all your documents in one place for simple, easy tracking.",s:[["App Store","https://apps.apple.com/in/app/infocontracts/id6754912187"],["Google Play","https://play.google.com/store/apps/details?id=com.infocontract.app"]]},
+ {n:"InfoMemo",w:"Secure Email Service Platform",d:"Smart and secure emails, labels, and custom folders in one organised space.",s:[["App Store","https://apps.apple.com/in/app/infomemo-secure-mail/id6757377301"],["Google Play","https://play.google.com/store/apps/details?id=com.infomemo.app"]]},
+ {n:"InfoConverse",w:"Host Meetings Without Interruptions",d:"Schedule secure video meetings that keep you focused and productive.",s:[["App Store","https://apps.apple.com/us/app/infoconverse/id6754912381"],["Google Play","https://play.google.com/store/apps/details?id=com.infoconverse.app"]]},
+ {n:"InfoQueries",w:"AI-Powered Search",d:"Access AI-powered answers with secure, private, and unbiased results.",s:[["App Store","https://apps.apple.com/us/app/infoqueries-private-ai-search/id6751334862"],["Google Play","https://play.google.com/store/apps/details?id=com.ensowebworks.infoqueries"]]}
 ];
 const skills=[
  ["Automation",["Playwright","Katalon Studio","BDD","Page Object Model","Hybrid frameworks","Cross-browser testing"]],
@@ -269,8 +271,8 @@ const skills=[
  ["Ways of working",["Agile Scrum","Sprint planning","Cross-functional collaboration","Stakeholder communication","Requirement analysis"]]
 ];
 const tags=a=>'<div class="tags">'+a.map(x=>'<span>'+x+'</span>').join('')+'</div>';
-document.getElementById('keyGrid').innerHTML=key.map(k=>'<article class="card key"><h3>'+k.n+'</h3><div class="what">'+k.w+'</div><ul>'+k.t.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+tags(k.p)+(k.s.length?'<div class="store">'+k.s.map(s=>'<a href="'+s[1]+'">'+s[0]+' ↗</a>').join('')+'</div>':'')+'</article>').join('');
-document.getElementById('otherGrid').innerHTML=oth.map(o=>'<article class="card"><h3>'+o.n+'</h3><div class="what">'+o.w+'</div></article>').join('');
+document.getElementById('keyGrid').innerHTML=key.map(k=>'<article class="card key"><h3>'+k.n+'</h3><div class="hl">'+k.w+'</div><div class="what">'+k.d+'</div><div class="lbl">What I tested</div><ul>'+k.t.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+tags(k.p)+(k.s.length?'<div class="store">'+k.s.map(s=>'<a href="'+s[1]+'">'+s[0]+' ↗</a>').join('')+'</div>':'')+'</article>').join('');
+document.getElementById('otherGrid').innerHTML=oth.map(o=>'<article class="card"><h3>'+o.n+'</h3><div class="hl">'+o.w+'</div><div class="what">'+o.d+'</div><div class="store">'+o.s.map(x=>'<a href="'+x[1]+'">'+x[0]+' ↗</a>').join('')+'</div></article>').join('');
 document.getElementById('skGrid').innerHTML=skills.map(s=>'<div><h3>'+s[0]+'</h3>'+tags(s[1])+'</div>').join('');
 }
 </script>
