@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aayush Agrawal portfolio</title>
+<meta name="claude:search" content="A dark, modern one-page portfolio website for a senior software QA analyst. It shows impact figures, cards for each product tested with app store links, a career timeline, grouped skills, certifications and contact details. Similar to a personal developer portfolio or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c111b;--bg2:#121a28;--card:#172236;--line:#26334a;--ink:#e8edf5;--mut:#9aa8bd;--acc:#4cc9f0;--hot:#ff7a59;--ok:#5fd0a5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+a{color:var(--acc)}
+.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn.p{background:var(--acc);color:#06121c;border-color:var(--acc)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(12,17,27,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{color:var(--mut);text-decoration:none;font-size:15px;white-space:nowrap;padding:10px 0}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:640px){nav .links{display:none}}
+</style>
+<nav><div class="wrap"><b>Aayush Agrawal</b><div class="links"><a href="#products">Products</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:radial-gradient(1200px 500px at 80% 0%,#16304a 0%,var(--bg) 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);margin:6px 0 10px}
+.role{color:var(--acc);font-weight:600;font-size:18px}
+.hero p{color:#c4cfdf;font-size:17px;max-width:60ch;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.run{background:#0a0f18;border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(76,201,240,.08);overflow:hidden;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+.run .top{display:flex;gap:7px;align-items:center;padding:12px 16px;background:#111827;border-bottom:1px solid var(--line);color:var(--mut);font-size:13px}
+.run .top i{width:11px;height:11px;border-radius:50%;background:#3a4559}
+.run .top i:nth-child(1){background:#ff6058}.run .top i:nth-child(2){background:#ffbd2e}.run .top i:nth-child(3){background:#28c840}
+.run .top span{margin-left:10px}
+.run ul{list-style:none;margin:0;padding:14px 18px}
+.run li{display:flex;gap:10px;padding:5px 0;color:#c9d3e2}
+.run li em{font-style:normal;color:var(--ok);flex:none}
+.run li small{margin-left:auto;color:var(--mut);flex:none}
+.run .sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.run .sum div{padding:14px 16px;border-right:1px solid var(--line)}
+.run .sum div:last-child{border-right:0}
+.run .sum b{display:block;font:700 24px "Space Grotesk",sans-serif;color:var(--ink)}
+.run .sum span{color:var(--mut);font-size:12px}
+.run .bar{height:6px;background:#1d2738}.run .bar div{height:100%;width:80%;background:linear-gradient(90deg,var(--acc),var(--ok))}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <div class="role">Senior Quality Analyst · Mumbai, India</div>
+   <h1>Aayush Agrawal</h1>
+   <p>4+ years making enterprise, banking and consumer apps release-ready. I test across Android, iOS and web, build Playwright and Katalon automation, and run the final checks before products go live to the public.</p>
+   <div class="cta">
+    <a class="btn p" href="mailto:agraayush99@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/aayush-agrawal-6b0763ba/">LinkedIn</a>
+    <a class="btn" href="https://github.com/aayush1910">GitHub</a>
+    <a class="btn" href="#products">See products tested</a>
+   </div>
+  </div>
+  <div class="run" aria-label="Illustration of a test run report">
+   <div class="top"><i></i><i></i><i></i><span>regression-suite · release check</span></div>
+   <ul>
+    <li><em>✓</em>InfoUniverse SSO login across apps<small>web · android · ios</small></li>
+    <li><em>✓</em>InfoProfile card sharing via QR &amp; link<small>android · ios</small></li>
+    <li><em>✓</em>InfoPhone end-to-end encryption<small>android · ios</small></li>
+    <li><em>✓</em>InfoPhone video call quality<small>android · ios · web</small></li>
+    <li><em>✓</em>InfoDatabox upload &amp; sharing APIs<small>postman</small></li>
+    <li><em>✓</em>InfoContracts e-sign permissions<small>web</small></li>
+   </ul>
+   <div class="bar"><div></div></div>
+   <div class="sum">
+    <div><b>~80%</b><span>automation coverage</span></div>
+    <div><b>~40%</b><span>faster regression</span></div>
+    <div><b>0</b><span>critical post-release defects</span></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.stats{background:var(--acc);color:#06121c}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px}
+.stats b{display:block;font:700 clamp(34px,4.5vw,48px)/1 "Space Grotesk",sans-serif}
+.stats span{font-weight:500;font-size:15px}
+</style>
+<section class="stats band" aria-label="Impact in numbers">
+ <div class="wrap">
+  <div><b>4+</b><span>years in software QA</span></div>
+  <div><b>8+</b><span>products tested end to end</span></div>
+  <div><b>1,500+</b><span>test cases executed</span></div>
+  <div><b>20+</b><span>production releases supported</span></div>
+  <div><b>300+</b><span>critical defects caught pre-production</span></div>
+ </div>
+</section>
+
+<style>
+#products{background:var(--bg)}
+.lead{color:var(--mut);max-width:68ch;margin:-14px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card.key{background:linear-gradient(160deg,#1b2a42,#162034);border-color:#2f4566}
+.card h3{font-size:22px}
+.card .what{color:var(--mut);font-size:15px;margin-top:-6px}
+.card ul{margin:0;padding-left:18px;color:#cfd8e6;font-size:15px}
+.card ul li{margin:3px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:99px;background:#0e1624;border:1px solid var(--line);color:#b9c6d8}
+.store{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.store a{font-size:14px;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:9px;border:1px solid #3a5577;color:var(--ink);min-height:40px;display:inline-flex;align-items:center}
+.store a:hover{border-color:var(--acc);color:var(--acc)}
+.flag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--hot)}
+.others{margin-top:34px}
+.others h3{font-size:20px;margin-bottom:14px;color:var(--mut);font-weight:600}
+.others .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.others .card{padding:18px}
+.others .card h3{font-size:19px;color:var(--ink);margin:0}
+</style>
+<section id="products" class="band">
+ <div class="wrap">
+  <h2>Products I've tested at Enso Webworks</h2>
+  <p class="lead">I've tested every product in the Enso Webworks suite, from new features and design changes to bug bounty testing and the final checks before public launch.</p>
+  <div class="grid" id="keyGrid"></div>
+  <div class="others"><h3>Other products tested</h3><div class="grid" id="otherGrid"></div></div>
+ </div>
+</section>
+
+<style>
+#experience{background:var(--bg2)}
+.tl{position:relative;display:grid;gap:22px;padding-left:28px}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.job::before{content:"";position:absolute;left:-28px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--bg2);border:3px solid var(--acc)}
+.job.now::before{background:var(--acc)}
+.job .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.job h3{font-size:22px}
+.job .dt{color:var(--acc);font-weight:600;font-size:15px}
+.job .rl{color:var(--mut);margin:2px 0 10px}
+.job ul{margin:0;padding-left:18px;color:#cfd8e6}
+.job li{margin:5px 0}
+.job li b{color:var(--ink)}
+</style>
+<section id="experience" class="band">
+ <div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl">
+   <article class="job now">
+    <div class="hd"><h3>Enso Webworks</h3><span class="dt">May 2025 – Present</span></div>
+    <div class="rl">Senior Quality Analyst · Mumbai</div>
+    <ul>
+     <li>Plan and execute end-to-end testing for <b>8+ products</b> across Android, iOS and web, owning Test Plans, RTM, test cases and release validation.</li>
+     <li>Engineer a hybrid BDD + POM framework in Playwright and Katalon Studio, cutting regression time by <b>~40%</b> and raising automation coverage to <b>~80%</b>.</li>
+     <li>Execute <b>1,500+</b> manual and automated test cases covering functionality, new requirements, design changes and new features.</li>
+     <li>Lead final pre-launch testing for public go-lives on the Play Store, App Store and web, enabling <b>20+ releases with zero critical post-release defects</b>.</li>
+     <li>Track recurring bugs across regression cycles and contribute to bug bounty testing, preventing fixed defects from returning.</li>
+     <li>Validate REST APIs and backend data with Postman and SQL; drive cross-functional collaboration with product and design stakeholders on Figma and requirement reviews.</li>
+    </ul>
+   </article>
+   <article class="job">
+    <div class="hd"><h3>Clover Infotech</h3><span class="dt">Feb 2025 – May 2025</span></div>
+    <div class="rl">Software Test Engineer · Mumbai</div>
+    <ul>
+     <li>Uncovered <b>300+ critical defects</b> in banking apps through functional, API and database testing, stopping them before production.</li>
+     <li>Reduced production defect leakage by <b>~30%</b> by applying structured regression testing and release validation.</li>
+     <li>Validated REST APIs with Postman and RestAssured and backend data with SQL, ensuring data accuracy and integrity.</li>
+    </ul>
+   </article>
+   <article class="job">
+    <div class="hd"><h3>Quality Kiosk · YES Bank project</h3><span class="dt">Sep 2022 – Feb 2025</span></div>
+    <div class="rl">Software QA Tester · Mumbai</div>
+    <ul>
+     <li>Automated <b>50+ regression test scripts</b> in Playwright and Katalon Studio, improving test execution efficiency by <b>~35%</b>.</li>
+     <li>Executed E2E, UAT, API, integration and cross-browser testing of critical banking workflows.</li>
+     <li>Managed the full defect lifecycle in JIRA, driving triage, RCA and fix validation with developers.</li>
+    </ul>
+   </article>
+  </div>
+ </div>
+</section>
+
+<style>
+#skills{background:var(--bg)}
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.sk div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.sk h3{font-size:18px;margin-bottom:12px;color:var(--acc)}
+.cr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:40px}
+.cr>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.cr h3{font-size:20px;margin-bottom:12px}
+.cr ul{list-style:none;margin:0;padding:0}
+.cr li{padding:8px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cr li:first-child{border-top:0}
+.cr li span{color:var(--mut)}
+</style>
+<section id="skills" class="band">
+ <div class="wrap">
+  <h2>Skills &amp; tools</h2>
+  <div class="sk" id="skGrid"></div>
+  <div class="cr">
+   <div><h3>Certifications</h3><ul>
+    <li>Katalon Expert</li><li>Katalon Practitioner</li><li>Katalon Professional</li><li>Java</li><li>Manual Testing &amp; Agile with JIRA</li>
+   </ul></div>
+   <div><h3>Education</h3><ul>
+    <li><b>MBA, Operations &amp; Data Science</b><span>NMIMS · 2025 – present</span></li>
+    <li><b>BE, Computer Engineering</b><span>University of Mumbai · 2018 – 2022</span></li>
+   </ul></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#contact{background:var(--hot);color:#1a0c06}
+#contact h2{margin-bottom:10px}
+#contact p{max-width:60ch;margin:0 0 24px;font-size:17px}
+#contact .row{display:flex;flex-wrap:wrap;gap:12px}
+#contact .btn{background:#1a0c06;color:#fff;border-color:#1a0c06}
+#contact .btn.l{background:transparent;color:#1a0c06;border-color:#1a0c06}
+#contact .det{margin-top:22px;font-weight:500;display:flex;flex-wrap:wrap;gap:8px 24px}
+footer{padding:22px max(5vw,16px);color:var(--mut);font-size:14px;background:var(--bg)}
+</style>
+<section id="contact" class="band">
+ <div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Open to Senior QA and QA Automation roles in Mumbai, Pune or remote. Available to join within 30 days.</p>
+  <div class="row">
+   <a class="btn" href="mailto:agraayush99@gmail.com">Email me</a>
+   <a class="btn l" href="https://www.linkedin.com/in/aayush-agrawal-6b0763ba/">LinkedIn</a>
+   <a class="btn l" href="https://github.com/aayush1910">GitHub</a>
+  </div>
+  <div class="det"><span>agraayush99@gmail.com</span><span>+91 75069 84334</span><span>github.com/aayush1910</span><span>Mumbai, India</span></div>
+ </div>
+</section>
+<footer><div class="wrap">© Aayush Agrawal · Senior Quality Analyst</div></footer>
+
+<script>
+{
+const key=[
+ {n:"InfoProfile",w:"Digital business card and professional networking app",t:["Profile, card sharing (QR & link) and networking features","Functional, UI, regression and API testing","Final pre-launch checks before public releases"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/us/app/infoprofile-digital-card/id6448977711"],["Google Play","https://play.google.com/store/apps/details?id=com.infoProfile.infoProfile"]]},
+ {n:"InfoPhone",w:"Secure messenger with encrypted chat, voice and video calls",t:["End-to-end encryption validation","Voice and video calling flows","Call and video quality across devices"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/us/app/infophone-secure-messenger/id6743106801"]]},
+ {n:"InfoDatabox",w:"Secure cloud storage application",t:["File upload, download and sharing","Storage management features","UI and API testing with Postman"],p:["Android","iOS","Web"],s:[]},
+ {n:"InfoUniverse",w:"Single sign-on (SSO) for every Enso product",t:["Login across all connected apps","Session handling and access checks","Cross-product regression on SSO changes"],p:["Android","iOS","Web"],s:[]}
+];
+const oth=[
+ {n:"InfoContracts",w:"E-signing, document workflows and permissions"},
+ {n:"InfoMemo",w:"Email platform"},
+ {n:"InfoConverse",w:"Video meetings"},
+ {n:"InfoQueries",w:"AI-powered search"}
+];
+const skills=[
+ ["Automation",["Playwright","Katalon Studio","BDD","Page Object Model","Hybrid frameworks","Cross-browser testing"]],
+ ["Mobile & security",["Android testing","iOS testing","Web testing","Encryption validation","Voice & video call testing","E-signature & permissions","Bug bounty"]],
+ ["API & database",["Postman","RestAssured","REST APIs","JSON","SQL","Backend validation"]],
+ ["Test engineering",["Functional","Regression","Integration","E2E","Smoke","UAT","Pre-launch testing","RTM","RCA"]],
+ ["Languages & tools",["JavaScript","TypeScript","JIRA","Git","GitHub","Figma review"]],
+ ["Ways of working",["Agile Scrum","Sprint planning","Cross-functional collaboration","Stakeholder communication","Requirement analysis"]]
+];
+const tags=a=>'<div class="tags">'+a.map(x=>'<span>'+x+'</span>').join('')+'</div>';
+document.getElementById('keyGrid').innerHTML=key.map(k=>'<article class="card key"><h3>'+k.n+'</h3><div class="what">'+k.w+'</div><ul>'+k.t.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+tags(k.p)+(k.s.length?'<div class="store">'+k.s.map(s=>'<a href="'+s[1]+'">'+s[0]+' ↗</a>').join('')+'</div>':'')+'</article>').join('');
+document.getElementById('otherGrid').innerHTML=oth.map(o=>'<article class="card"><h3>'+o.n+'</h3><div class="what">'+o.w+'</div></article>').join('');
+document.getElementById('skGrid').innerHTML=skills.map(s=>'<div><h3>'+s[0]+'</h3>'+tags(s[1])+'</div>').join('');
+}
+</script>
+</body>
+</html>
