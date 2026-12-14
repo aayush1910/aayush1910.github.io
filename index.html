@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aayush Agrawal portfolio</title>
-<meta name="claude:search" content="A dark, modern one-page portfolio website for a senior software QA analyst. It shows impact figures, cards for each product tested with app store links, a career timeline, grouped skills, certifications and contact details. Similar to a personal developer portfolio or online resume.">
+<meta name="claude:search" content="A dark, modern one-page portfolio website for a senior software QA analyst. It shows impact figures, cards for each product and banking project tested, with app store links, a career timeline, grouped skills, certifications and contact details. Similar to a personal developer portfolio or online resume.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -34,7 +34,7 @@ nav .links a{color:var(--mut);text-decoration:none;font-size:15px;white-space:no
 nav .links a:hover{color:var(--ink)}
 @media(max-width:640px){nav .links{display:none}}
 </style>
-<nav><div class="wrap"><b>Aayush Agrawal</b><div class="links"><a href="#products">Products</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Aayush Agrawal</b><div class="links"><a href="#products">Products</a><a href="#banking">Banking</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
 .hero{background:radial-gradient(1200px 500px at 80% 0%,#16304a 0%,var(--bg) 60%)}
@@ -65,7 +65,7 @@ nav .links a:hover{color:var(--ink)}
   <div>
    <div class="role">Senior Quality Analyst · Mumbai, India</div>
    <h1>Aayush Agrawal</h1>
-   <p>4+ years making enterprise, banking and consumer apps release-ready. I test across Android, iOS and web, build Playwright and Katalon automation, and run the final checks before products go live to the public.</p>
+   <p>4+ years making banking, enterprise and consumer apps release-ready, from YES Bank's employee and fund-transfer systems to Enso Webworks' full product suite. I test across Android, iOS and web, build Playwright and Katalon automation, and run the final checks before products go live to the public.</p>
    <div class="cta">
     <a class="btn p" href="mailto:agraayush99@gmail.com">Email me</a>
     <a class="btn" href="https://www.linkedin.com/in/aayush-agrawal-6b0763ba/">LinkedIn</a>
@@ -80,7 +80,7 @@ nav .links a:hover{color:var(--ink)}
     <li><em>✓</em>InfoProfile digital card sharing<small>web · android · ios</small></li>
     <li><em>✓</em>InfoPhone end-to-end encryption, chat, audio &amp; video calls<small>web · android · ios</small></li>
     <li><em>✓</em>InfoDatabox upload &amp; sharing APIs<small>web · android · ios</small></li>
-    <li><em>✓</em>InfoContracts e-sign permissions<small>web · android · ios</small></li>
+    <li><em>✓</em>YES Bank fund transfer policy &amp; history<small>web</small></li>
    </ul>
    <div class="bar"><div></div></div>
    <div class="sum">
@@ -145,7 +145,50 @@ nav .links a:hover{color:var(--ink)}
 </section>
 
 <style>
-#experience{background:var(--bg2)}
+#banking{background:var(--bg2)}
+#banking .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))}
+.mods{display:flex;flex-wrap:wrap;gap:8px}
+.mods span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:8px;background:rgba(255,122,89,.12);color:#ffb39f;border:1px solid rgba(255,122,89,.35);white-space:nowrap}
+</style>
+<section id="banking" class="band">
+ <div class="wrap">
+  <h2>Banking projects at YES Bank</h2>
+  <p class="lead">Through Quality Kiosk (Sep 2022 – Feb 2025), I tested critical YES Bank web applications for employees and customers, automating 50+ regression scripts and improving test execution efficiency by ~35%.</p>
+  <div class="grid">
+   <article class="card key">
+    <h3>HRIMS Portal</h3>
+    <div class="hl">Employee Reimbursement &amp; Travel Management</div>
+    <div class="what">YES Bank's internal HR portal where employees raise reimbursement claims, book travel through vouchers and track their past trips.</div>
+    <div class="mods"><span>Reimbursements</span><span>Travel vouchers</span><span>Travel history</span></div>
+    <div class="lbl">What I tested</div>
+    <ul>
+     <li>End-to-end reimbursement claim and travel voucher flows</li>
+     <li>Travel history records and data accuracy, validated with SQL</li>
+     <li>UAT, integration and cross-browser testing</li>
+     <li>Regression automation in Playwright and Katalon Studio</li>
+    </ul>
+    <div class="tags"><span>Web</span><span>Banking</span><span>HR</span></div>
+   </article>
+   <article class="card key">
+    <h3>Fund Transfer Policy &amp; History</h3>
+    <div class="hl">Fund Transfer Rules &amp; Transaction Tracking</div>
+    <div class="what">The module that sets the policies governing fund transfers and keeps a complete history of every transfer made.</div>
+    <div class="mods"><span>Policy setup</span><span>Fund transfers</span><span>Transfer history</span></div>
+    <div class="lbl">What I tested</div>
+    <ul>
+     <li>Policy creation and rules applied to fund transfers</li>
+     <li>Transfer history accuracy against backend data with SQL</li>
+     <li>API responses verified with Postman</li>
+     <li>E2E, UAT and regression testing of critical transfer workflows</li>
+    </ul>
+    <div class="tags"><span>Web</span><span>Banking</span><span>Payments</span></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<style>
+#experience{background:var(--bg)}
 .tl{position:relative;display:grid;gap:22px;padding-left:28px}
 .tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
 .job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
@@ -189,7 +232,7 @@ nav .links a:hover{color:var(--ink)}
     <div class="rl">Software QA Tester · Mumbai</div>
     <ul>
      <li>Automated <b>50+ regression test scripts</b> in Playwright and Katalon Studio, improving test execution efficiency by <b>~35%</b>.</li>
-     <li>Executed E2E, UAT, API, integration and cross-browser testing of critical banking workflows.</li>
+     <li>Tested the <b>HRIMS portal</b> (reimbursements, travel vouchers, travel history) and the <b>fund transfer policy and transfer history</b> module through E2E, UAT, API, integration and cross-browser testing.</li>
      <li>Managed the full defect lifecycle in JIRA, driving triage, RCA and fix validation with developers.</li>
     </ul>
    </article>
@@ -198,7 +241,7 @@ nav .links a:hover{color:var(--ink)}
 </section>
 
 <style>
-#skills{background:var(--bg)}
+#skills{background:var(--bg2)}
 .sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
 .sk>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
 .sk h3{font-size:18px;margin-bottom:12px;color:var(--acc)}
