@@ -1,332 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="format-detection" content="telephone=no">
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aayush Agrawal portfolio</title>
-<meta name="claude:search" content="A dark, modern one-page portfolio website for a senior software QA analyst. It shows impact figures, cards for each product and banking project tested, with app store links, a career timeline, grouped skills, certifications and contact details. Similar to a personal developer portfolio or online resume.">
+<meta name="format-detection" content="telephone=no">
+<title>Aayush Agrawal – Senior Quality Analyst</title>
+<meta name="claude:search" content="A personal portfolio for a senior software QA analyst. It introduces the person, then shows case-study cards for each app and banking project tested, with tags, summaries and illustrated thumbnails, plus contact links. Similar to a designer or developer portfolio.">
+<meta name="description" content="A personal portfolio for a senior software QA analyst. It introduces the person, then shows case-study cards for each app and banking project tested, with tags, summaries and illustrated thumbnails, plus contact links. Similar to a designer or developer portfolio.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--bg:#0c111b;--bg2:#121a28;--card:#172236;--line:#26334a;--ink:#e8edf5;--mut:#9aa8bd;--acc:#4cc9f0;--hot:#ff7a59;--ok:#5fd0a5}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;margin:0}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
-a{color:var(--acc)}
-.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--card)}
-.btn.p{background:var(--acc);color:#06121c;border-color:var(--acc)}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav class="top"><div class="wrap">
+ <a class="brand" href="index.html">Aayush Agrawal</a>
+ <div class="links"><a href="index.html#work">Work</a><a href="other-projects.html">Other projects</a><a href="https://aayush1910.github.io/Aayush-Agrawal-Resume.pdf">Resume</a><a href="index.html#contact">Contact</a></div>
+</div></nav>
 
-<style>
-nav{position:sticky;top:0;z-index:5;background:rgba(12,17,27,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
-nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;margin-right:auto;white-space:nowrap}
-nav .links{display:flex;gap:18px;overflow-x:auto}
-nav .links a{color:var(--mut);text-decoration:none;font-size:15px;white-space:nowrap;padding:10px 0}
-nav .links a:hover{color:var(--ink)}
-@media(max-width:640px){nav .links{display:none}}
-</style>
-<nav><div class="wrap"><b>Aayush Agrawal</b><div class="links"><a href="#products">Products</a><a href="#banking">Banking</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
-
-<style>
-.hero{background:radial-gradient(1200px 500px at 80% 0%,#16304a 0%,var(--bg) 60%)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.hero h1{font-size:clamp(40px,6vw,64px);margin:6px 0 10px}
-.role{color:var(--acc);font-weight:600;font-size:18px}
-.hero p{color:#c4cfdf;font-size:17px;max-width:60ch;margin:0 0 26px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.run{background:#0a0f18;border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(76,201,240,.08);overflow:hidden;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
-.run .top{display:flex;gap:7px;align-items:center;padding:12px 16px;background:#111827;border-bottom:1px solid var(--line);color:var(--mut);font-size:13px}
-.run .top i{width:11px;height:11px;border-radius:50%;background:#3a4559}
-.run .top i:nth-child(1){background:#ff6058}.run .top i:nth-child(2){background:#ffbd2e}.run .top i:nth-child(3){background:#28c840}
-.run .top span{margin-left:10px}
-.run ul{list-style:none;margin:0;padding:14px 18px}
-.run li{display:flex;gap:10px;padding:5px 0;color:#c9d3e2}
-.run li em{font-style:normal;color:var(--ok);flex:none}
-.run li small{margin-left:auto;color:var(--mut);flex:none}
-.run .sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
-.run .sum div{padding:14px 16px;border-right:1px solid var(--line)}
-.run .sum div:last-child{border-right:0}
-.run .sum b{display:block;font:700 24px "Space Grotesk",sans-serif;color:var(--ink)}
-.run .sum span{color:var(--mut);font-size:12px}
-.run .bar{height:6px;background:#1d2738}.run .bar div{height:100%;width:80%;background:linear-gradient(90deg,var(--acc),var(--ok))}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<header class="hero band">
- <div class="wrap">
-  <div>
-   <div class="role">Senior Quality Analyst · Mumbai, India</div>
-   <h1>Aayush Agrawal</h1>
-   <p>4+ years making banking, enterprise and consumer apps release-ready, from YES Bank's employee and fund-transfer systems to Enso Webworks' full product suite. I test across Android, iOS and web, build Playwright and Katalon automation, and run the final checks before products go live to the public.</p>
-   <div class="cta">
-    <a class="btn p" href="mailto:agraayush99@gmail.com">Email me</a>
-    <a class="btn" href="https://www.linkedin.com/in/aayush-agrawal-6b0763ba/">LinkedIn</a>
-    <a class="btn" href="https://github.com/aayush1910">GitHub</a>
-    <a class="btn" href="#products">See products tested</a>
-   </div>
-  </div>
-  <div class="run" aria-label="Illustration of a test run report">
-   <div class="top"><i></i><i></i><i></i><span>regression-suite · release check</span></div>
-   <ul>
-    <li><em>✓</em>InfoUniverse SSO login across apps<small>web · android · ios</small></li>
-    <li><em>✓</em>InfoProfile digital card sharing<small>web · android · ios</small></li>
-    <li><em>✓</em>InfoPhone end-to-end encryption, chat, audio &amp; video calls<small>web · android · ios</small></li>
-    <li><em>✓</em>InfoDatabox upload &amp; sharing APIs<small>web · android · ios</small></li>
-    <li><em>✓</em>YES Bank NEFT/RTGS transfer policy &amp; history<small>web</small></li>
-   </ul>
-   <div class="bar"><div></div></div>
-   <div class="sum">
-    <div><b>80%</b><span>automation coverage</span></div>
-    <div><b>40%</b><span>faster regression</span></div>
-    <div><b>0</b><span>critical post-release defects</span></div>
-   </div>
-  </div>
+<header class="hero band"><div class="wrap">
+ <div>
+  <p class="kicker">Aayush Agrawal · Senior Quality Analyst</p>
+  <h1>Hi, I'm Aayush 👋</h1>
+  <p class="lede">I test banking systems and consumer apps across Android, iOS and web, and make sure they're ready before real users get them.</p>
+  <div class="cta"><a class="btn p" href="#work">See my work</a><a class="btn" href="https://aayush1910.github.io/Aayush-Agrawal-Resume.pdf">Download resume</a></div>
  </div>
-</header>
+ <div class="art"><svg viewBox="0 0 380 300" role="img" aria-label="Illustration of a phone and browser being checked with a magnifying glass">
+<circle cx="190" cy="150" r="140" fill="#ffe1d6"/>
+<rect x="60" y="70" width="190" height="140" rx="12" fill="#fff" stroke="#14161c" stroke-width="3"/>
+<rect x="60" y="70" width="190" height="24" rx="12" fill="#14161c"/><rect x="60" y="82" width="190" height="12" fill="#14161c"/>
+<circle cx="76" cy="82" r="4" fill="#ff6058"/><circle cx="89" cy="82" r="4" fill="#ffbd2e"/><circle cx="102" cy="82" r="4" fill="#28c840"/>
+<rect x="76" y="108" width="90" height="10" rx="5" fill="#14161c"/>
+<rect x="76" y="130" width="150" height="10" rx="5" fill="#e7e9ef"/><rect x="76" y="150" width="130" height="10" rx="5" fill="#e7e9ef"/><rect x="76" y="170" width="140" height="10" rx="5" fill="#e7e9ef"/>
+<rect x="232" y="104" width="86" height="160" rx="16" fill="#14161c"/><rect x="239" y="114" width="72" height="142" rx="10" fill="#fff"/>
+<rect x="248" y="128" width="40" height="8" rx="4" fill="#14161c"/><rect x="248" y="146" width="54" height="8" rx="4" fill="#ff6b4a" opacity=".5"/><rect x="248" y="162" width="46" height="8" rx="4" fill="#e7e9ef"/>
+<circle cx="275" cy="210" r="17" fill="#1f9d6b"/><path d="M266 210l6 6 12-13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="140" cy="200" r="40" fill="#fff" fill-opacity=".55" stroke="#14161c" stroke-width="6"/>
+<path d="M168 228l34 34" stroke="#14161c" stroke-width="12" stroke-linecap="round"/>
+<path d="M126 196c0-8 6-14 14-14s14 6 14 14v8c0 8-6 14-14 14s-14-6-14-14z" fill="#e2533b"/><path d="M128 198h-8M152 198h8M130 188l-6-5M150 188l6-5M128 210l-7 4M152 210l7 4" stroke="#e2533b" stroke-width="3" stroke-linecap="round"/>
+</svg></div>
+</div></header>
 
-<style>
-.stats{background:var(--acc);color:#06121c}
-.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px}
-.stats b{display:block;font:700 clamp(34px,4.5vw,48px)/1 "Space Grotesk",sans-serif}
-.stats span{font-weight:500;font-size:15px}
-</style>
-<section class="stats band" aria-label="Impact in numbers">
- <div class="wrap">
-  <div><b>4+</b><span>years in software QA</span></div>
-  <div><b>8+</b><span>products tested end to end</span></div>
-  <div><b>5,000+</b><span>test cases executed</span></div>
-  <div><b>20+</b><span>production releases supported</span></div>
-  <div><b>500+</b><span>critical defects caught pre-production</span></div>
+<section class="band about"><div class="wrap">
+ <h2>About me</h2>
+ <div class="cols">
+  <p>I started my QA career in 2022 at Quality Kiosk on the YES Bank project, testing NEFT and RTGS fund transfers and the bank's HR portal. Banking taught me to check every number twice and to trust data only after I've validated it in the database.</p>
+  <p>Today I'm a Senior Quality Analyst at Enso Webworks, where I test the entire product suite: secure calling, cloud storage, single sign-on and more. I own testing from the first Figma review to the final check before an app goes live on the Play Store, App Store and web.</p>
+  <p>I build automation with Playwright, TypeScript and Katalon Studio, test APIs with Postman and validate data with SQL. Alongside work, I'm pursuing an MBA in Operations &amp; Data Science at NMIMS.</p>
  </div>
-</section>
-
-<style>
-#products{background:var(--bg)}
-.lead{color:var(--mut);max-width:68ch;margin:-14px 0 30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
-.card.key{background:linear-gradient(160deg,#1b2a42,#162034);border-color:#2f4566}
-.card h3{font-size:22px}
-.card .hl{font:600 17px/1.3 "Space Grotesk",sans-serif;color:var(--acc);margin-top:-4px}
-.card .what{color:var(--mut);font-size:15px;margin-top:-6px}
-.card .lbl{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:-6px}
-.card ul{margin:0;padding-left:18px;color:#cfd8e6;font-size:15px}
-.card ul li{margin:3px 0}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{white-space:nowrap;font-size:13px;padding:3px 10px;border-radius:99px;background:#0e1624;border:1px solid var(--line);color:#b9c6d8}
-.store{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
-.store a{font-size:14px;flex:none;font-weight:600;text-decoration:none;padding:9px 14px;border-radius:9px;border:1px solid #3a5577;color:var(--ink);min-height:40px;display:inline-flex;align-items:center}
-.store a:hover{border-color:var(--acc);color:var(--acc)}
-.flag{align-self:flex-start;font-size:13px;font-weight:600;color:var(--hot)}
-#keyGrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))}
-.others{margin-top:34px}
-.others h3{font-size:20px;margin-bottom:14px;color:var(--mut);font-weight:600}
-.others .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
-.others .card{padding:18px}
-.others .card h3{font-size:19px;color:var(--ink);margin:0}
-.others .store{flex-wrap:nowrap;gap:8px}
-.others .store a{padding:8px 11px;font-size:13px;white-space:nowrap;min-height:40px}
-</style>
-<section id="products" class="band">
- <div class="wrap">
-  <h2>Products I've tested at Enso Webworks</h2>
-  <p class="lead">I've tested every product in the Enso Webworks suite, from new features and design changes to bug bounty testing and the final checks before public launch.</p>
-  <div class="grid" id="keyGrid"></div>
-  <div class="others"><h3>Other products tested</h3><div class="grid" id="otherGrid"></div></div>
+ <div class="nums">
+  <div><b>4+</b><span>years in QA</span></div><div><b>8+</b><span>products tested</span></div>
+  <div><b>5,000+</b><span>test cases executed</span></div><div><b>20+</b><span>releases, zero critical defects</span></div>
+  <div><b>500+</b><span>critical defects caught</span></div>
  </div>
-</section>
+</div></section>
 
-<style>
-#banking{background:var(--bg2)}
-#banking .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))}
-.mods{display:flex;flex-wrap:wrap;gap:8px}
-.mods span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:8px;background:rgba(255,122,89,.12);color:#ffb39f;border:1px solid rgba(255,122,89,.35);white-space:nowrap}
-</style>
-<section id="banking" class="band">
- <div class="wrap">
-  <h2>Banking projects at YES Bank</h2>
-  <p class="lead">Through Quality Kiosk (Sep 2022 – Feb 2025), I tested critical YES Bank web applications for employees and customers, automating 50+ regression scripts and improving test execution efficiency by 35%.</p>
-  <div class="grid">
-   <article class="card key">
-    <h3>HRIMS Portal</h3>
-    <div class="hl">Employee Reimbursement &amp; Travel Management</div>
-    <div class="what">YES Bank's internal HR portal where employees raise reimbursement claims, book travel through vouchers and track their past trips.</div>
-    <div class="mods"><span>Reimbursements</span><span>Travel vouchers</span><span>Travel history</span></div>
-    <div class="lbl">What I tested</div>
-    <ul>
-     <li>End-to-end reimbursement claim and travel voucher flows</li>
-     <li>Travel history records and data accuracy, validated with SQL</li>
-     <li>UAT, integration and cross-browser testing</li>
-     <li>Regression automation in Playwright and Katalon Studio</li>
-    </ul>
-    <div class="tags"><span>Web</span><span>Banking</span><span>HR</span></div>
-   </article>
-   <article class="card key">
-    <h3>Fund Transfer Policy &amp; History</h3>
-    <div class="hl">NEFT &amp; RTGS Transfer Rules and Tracking</div>
-    <div class="what">The module that sets the policies for NEFT and RTGS fund transfers and keeps a complete history of every transfer made.</div>
-    <div class="mods"><span>NEFT</span><span>RTGS</span><span>Policy setup</span><span>Transfer history</span></div>
-    <div class="lbl">What I tested</div>
-    <ul>
-     <li>Policy creation and rules applied to NEFT and RTGS transfers</li>
-     <li>Transfer history accuracy against backend data with SQL</li>
-     <li>API responses verified with Postman</li>
-     <li>E2E, UAT and regression testing of critical transfer workflows</li>
-    </ul>
-    <div class="tags"><span>Web</span><span>Banking</span><span>Payments</span></div>
-   </article>
-  </div>
+<section id="work" class="band work"><div class="wrap">
+ <h2>Work</h2>
+ <p class="sub">Selected projects from Enso Webworks and the YES Bank project.</p>
+ <div class="grid"><a class="card" href="work/infophone.html">
+ <div class="thumb"><svg viewBox="0 0 420 300" role="img" aria-hidden="true"><rect width="420" height="300" fill="#dfe8ff"/>
+<circle cx="340" cy="70" r="90" fill="#fff" opacity=".35"/><circle cx="60" cy="260" r="70" fill="#fff" opacity=".25"/>
+<ellipse cx="210" cy="292" rx="95" ry="10" fill="#000" opacity=".08"/>
+<rect x="128" y="34" width="164" height="262" rx="26" fill="#14161c"/>
+<rect x="138" y="46" width="144" height="250" rx="18" fill="#fff"/>
+<rect x="186" y="54" width="48" height="8" rx="4" fill="#14161c"/>
+<rect x="150" y="72" width="60" height="10" rx="5" fill="#14161c" opacity=".8"/>
+<rect x="150" y="95" width="110" height="18" rx="9" fill="#3b5bdb" opacity="0.55"/><rect x="150" y="129" width="90" height="18" rx="9" fill="#3b5bdb" opacity="0.25"/><rect x="150" y="163" width="120" height="18" rx="9" fill="#3b5bdb" opacity="0.55"/><rect x="150" y="197" width="70" height="18" rx="9" fill="#3b5bdb" opacity="0.25"/><rect x="150" y="231" width="100" height="18" rx="9" fill="#3b5bdb" opacity="0.55"/>
+<circle cx="292" cy="96" r="30" fill="#3b5bdb"/><path d="M279 96l9 9 17-19" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="186" width="96" height="34" rx="17" fill="#fff"/><text x="88" y="208" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#14161c" text-anchor="middle">Encrypted ✓</text>
+</svg></div>
+ <div class="cbody"><div class="tags">Mobile testing • Security • API testing</div>
+  <h3>InfoPhone</h3><p>Testing a secure messenger&#x27;s encryption, chat, audio and video calls on Android, iOS and web.</p>
+  <span class="go">View case study <i>→</i></span></div>
+</a><a class="card" href="work/infouniverse.html">
+ <div class="thumb"><svg viewBox="0 0 420 300" role="img" aria-hidden="true"><rect width="420" height="300" fill="#e3f6ef"/>
+<circle cx="360" cy="250" r="90" fill="#fff" opacity=".3"/><circle cx="40" cy="40" r="60" fill="#fff" opacity=".3"/>
+<rect x="58" y="58" width="304" height="232" rx="14" fill="#fff"/>
+<rect x="58" y="58" width="304" height="30" rx="14" fill="#14161c"/><rect x="58" y="74" width="304" height="14" fill="#14161c"/>
+<circle cx="78" cy="73" r="5" fill="#ff6058"/><circle cx="94" cy="73" r="5" fill="#ffbd2e"/><circle cx="110" cy="73" r="5" fill="#28c840"/>
+<rect x="78" y="104" width="120" height="12" rx="6" fill="#14161c" opacity=".85"/>
+<rect x="78" y="132" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="141" r="6" fill="#1f9d6b"/><rect x="78" y="160" width="264" height="18" rx="4" fill="#1f9d6b" opacity="0.35"/><circle cx="320" cy="169" r="6" fill="#1f9d6b"/><rect x="78" y="188" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="197" r="6" fill="#e2533b"/><rect x="78" y="216" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="225" r="6" fill="#1f9d6b"/><rect x="78" y="244" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="253" r="6" fill="#1f9d6b"/>
+<rect x="250" y="24" width="140" height="34" rx="17" fill="#1f9d6b"/><text x="320" y="46" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">One login ✓</text>
+</svg></div>
+ <div class="cbody"><div class="tags">SSO • Cross-product testing • Regression</div>
+  <h3>InfoUniverse</h3><p>Testing the single sign-on that connects every Enso product under one account.</p>
+  <span class="go">View case study <i>→</i></span></div>
+</a><a class="card" href="work/yes-bank-fund-transfer.html">
+ <div class="thumb"><svg viewBox="0 0 420 300" role="img" aria-hidden="true"><rect width="420" height="300" fill="#ffe7df"/>
+<circle cx="360" cy="250" r="90" fill="#fff" opacity=".3"/><circle cx="40" cy="40" r="60" fill="#fff" opacity=".3"/>
+<rect x="58" y="58" width="304" height="232" rx="14" fill="#fff"/>
+<rect x="58" y="58" width="304" height="30" rx="14" fill="#14161c"/><rect x="58" y="74" width="304" height="14" fill="#14161c"/>
+<circle cx="78" cy="73" r="5" fill="#ff6058"/><circle cx="94" cy="73" r="5" fill="#ffbd2e"/><circle cx="110" cy="73" r="5" fill="#28c840"/>
+<rect x="78" y="104" width="120" height="12" rx="6" fill="#14161c" opacity=".85"/>
+<rect x="78" y="132" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="141" r="6" fill="#1f9d6b"/><rect x="78" y="160" width="264" height="18" rx="4" fill="#e2533b" opacity="0.35"/><circle cx="320" cy="169" r="6" fill="#1f9d6b"/><rect x="78" y="188" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="197" r="6" fill="#e2533b"/><rect x="78" y="216" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="225" r="6" fill="#1f9d6b"/><rect x="78" y="244" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="253" r="6" fill="#1f9d6b"/>
+<rect x="250" y="24" width="140" height="34" rx="17" fill="#e2533b"/><text x="320" y="46" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">NEFT · RTGS</text>
+</svg></div>
+ <div class="cbody"><div class="tags">Banking • Payments • SQL validation</div>
+  <h3>YES Bank · NEFT &amp; RTGS</h3><p>Testing the policy setup for NEFT and RTGS fund transfers and the complete transfer history.</p>
+  <span class="go">View case study <i>→</i></span></div>
+</a><a class="card" href="work/yes-bank-hrims.html">
+ <div class="thumb"><svg viewBox="0 0 420 300" role="img" aria-hidden="true"><rect width="420" height="300" fill="#f1e8ff"/>
+<circle cx="360" cy="250" r="90" fill="#fff" opacity=".3"/><circle cx="40" cy="40" r="60" fill="#fff" opacity=".3"/>
+<rect x="58" y="58" width="304" height="232" rx="14" fill="#fff"/>
+<rect x="58" y="58" width="304" height="30" rx="14" fill="#14161c"/><rect x="58" y="74" width="304" height="14" fill="#14161c"/>
+<circle cx="78" cy="73" r="5" fill="#ff6058"/><circle cx="94" cy="73" r="5" fill="#ffbd2e"/><circle cx="110" cy="73" r="5" fill="#28c840"/>
+<rect x="78" y="104" width="120" height="12" rx="6" fill="#14161c" opacity=".85"/>
+<rect x="78" y="132" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="141" r="6" fill="#1f9d6b"/><rect x="78" y="160" width="264" height="18" rx="4" fill="#7048e8" opacity="0.35"/><circle cx="320" cy="169" r="6" fill="#1f9d6b"/><rect x="78" y="188" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="197" r="6" fill="#e2533b"/><rect x="78" y="216" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="225" r="6" fill="#1f9d6b"/><rect x="78" y="244" width="264" height="18" rx="4" fill="#e7e9ef" opacity="1"/><circle cx="320" cy="253" r="6" fill="#1f9d6b"/>
+<rect x="250" y="24" width="140" height="34" rx="17" fill="#7048e8"/><text x="320" y="46" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Claims ✓</text>
+</svg></div>
+ <div class="cbody"><div class="tags">Banking • UAT • Automation</div>
+  <h3>YES Bank · HRIMS Portal</h3><p>Testing the bank&#x27;s HR portal for reimbursements, travel vouchers and travel history.</p>
+  <span class="go">View case study <i>→</i></span></div>
+</a><a class="card" href="work/infodatabox.html">
+ <div class="thumb"><svg viewBox="0 0 420 300" role="img" aria-hidden="true"><rect width="420" height="300" fill="#fff1cc"/>
+<circle cx="340" cy="70" r="90" fill="#fff" opacity=".35"/><circle cx="60" cy="260" r="70" fill="#fff" opacity=".25"/>
+<ellipse cx="210" cy="292" rx="95" ry="10" fill="#000" opacity=".08"/>
+<rect x="128" y="34" width="164" height="262" rx="26" fill="#14161c"/>
+<rect x="138" y="46" width="144" height="250" rx="18" fill="#fff"/>
+<rect x="186" y="54" width="48" height="8" rx="4" fill="#14161c"/>
+<rect x="150" y="72" width="60" height="10" rx="5" fill="#14161c" opacity=".8"/>
+<rect x="150" y="95" width="120" height="18" rx="9" fill="#d97706" opacity="0.55"/><rect x="150" y="129" width="80" height="18" rx="9" fill="#d97706" opacity="0.25"/><rect x="150" y="163" width="110" height="18" rx="9" fill="#d97706" opacity="0.55"/><rect x="150" y="197" width="100" height="18" rx="9" fill="#d97706" opacity="0.25"/><rect x="150" y="231" width="60" height="18" rx="9" fill="#d97706" opacity="0.55"/>
+<circle cx="292" cy="96" r="30" fill="#d97706"/><path d="M279 96l9 9 17-19" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="186" width="96" height="34" rx="17" fill="#fff"/><text x="88" y="208" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#14161c" text-anchor="middle">Uploaded ✓</text>
+</svg></div>
+ <div class="cbody"><div class="tags">Cloud storage • API testing • Mobile testing</div>
+  <h3>InfoDatabox</h3><p>Testing secure cloud storage: upload, download, sharing and storage management.</p>
+  <span class="go">View case study <i>→</i></span></div>
+</a><a class="card" href="work/infoprofile.html">
+ <div class="thumb"><svg viewBox="0 0 420 300" role="img" aria-hidden="true"><rect width="420" height="300" fill="#ffe3ef"/>
+<circle cx="340" cy="70" r="90" fill="#fff" opacity=".35"/><circle cx="60" cy="260" r="70" fill="#fff" opacity=".25"/>
+<ellipse cx="210" cy="292" rx="95" ry="10" fill="#000" opacity=".08"/>
+<rect x="128" y="34" width="164" height="262" rx="26" fill="#14161c"/>
+<rect x="138" y="46" width="144" height="250" rx="18" fill="#fff"/>
+<rect x="186" y="54" width="48" height="8" rx="4" fill="#14161c"/>
+<rect x="150" y="72" width="60" height="10" rx="5" fill="#14161c" opacity=".8"/>
+<rect x="150" y="95" width="90" height="18" rx="9" fill="#d6336c" opacity="0.55"/><rect x="150" y="129" width="120" height="18" rx="9" fill="#d6336c" opacity="0.25"/><rect x="150" y="163" width="70" height="18" rx="9" fill="#d6336c" opacity="0.55"/><rect x="150" y="197" width="110" height="18" rx="9" fill="#d6336c" opacity="0.25"/><rect x="150" y="231" width="95" height="18" rx="9" fill="#d6336c" opacity="0.55"/>
+<circle cx="292" cy="96" r="30" fill="#d6336c"/><path d="M279 96l9 9 17-19" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="186" width="96" height="34" rx="17" fill="#fff"/><text x="88" y="208" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#14161c" text-anchor="middle">Card shared ✓</text>
+</svg></div>
+ <div class="cbody"><div class="tags">Mobile testing • Functional • API testing</div>
+  <h3>InfoProfile</h3><p>Testing a digital identity app built around digital card sharing and networking.</p>
+  <span class="go">View case study <i>→</i></span></div>
+</a></div>
+ <p class="more"><a href="other-projects.html">See other products I've tested →</a></p>
+</div></section>
+
+<section class="band tools"><div class="wrap">
+ <h2>Toolbox</h2>
+ <div class="tbox">
+  <div><h3>Automation</h3><p>Playwright · TypeScript · JavaScript · Katalon Studio · BDD · Page Object Model</p></div>
+  <div><h3>API &amp; data</h3><p>Postman · RestAssured · REST APIs · SQL</p></div>
+  <div><h3>Testing</h3><p>Functional · Regression · E2E · UAT · Mobile · Pre-launch · RCA</p></div>
+  <div><h3>Ways of working</h3><p>JIRA · Git · GitHub · Agile Scrum · Figma reviews · Cross-functional collaboration</p></div>
  </div>
-</section>
-
-<style>
-#experience{background:var(--bg)}
-.tl{position:relative;display:grid;gap:22px;padding-left:28px}
-.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.job::before{content:"";position:absolute;left:-28px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--bg2);border:3px solid var(--acc)}
-.job.now::before{background:var(--acc)}
-.job .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
-.job h3{font-size:22px}
-.job .dt{color:var(--acc);font-weight:600;font-size:15px}
-.job .rl{color:var(--mut);margin:2px 0 10px}
-.job ul{margin:0;padding-left:18px;color:#cfd8e6}
-.job li{margin:5px 0}
-.job li b{color:var(--ink)}
-</style>
-<section id="experience" class="band">
- <div class="wrap">
-  <h2>Experience</h2>
-  <div class="tl">
-   <article class="job now">
-    <div class="hd"><h3>Enso Webworks</h3><span class="dt">May 2025 – Present</span></div>
-    <div class="rl">Senior Quality Analyst · Mumbai</div>
-    <ul>
-     <li>Plan and execute end-to-end testing for <b>8+ products</b> across Android, iOS and web, owning Test Plans, RTM, test cases and release validation.</li>
-     <li>Engineer a hybrid BDD + POM framework in Playwright and Katalon Studio, cutting regression time by <b>40%</b> and raising automation coverage to <b>80%</b>.</li>
-     <li>Execute <b>5,000+</b> manual and automated test cases covering functionality, new requirements, design changes and new features.</li>
-     <li>Lead final pre-launch testing for public go-lives on the Play Store, App Store and web, enabling <b>20+ releases with zero critical post-release defects</b>.</li>
-     <li>Track recurring bugs across regression cycles and contribute to bug bounty testing, preventing fixed defects from returning.</li>
-     <li>Validate REST APIs and backend data with Postman and SQL; drive cross-functional collaboration with product and design stakeholders on Figma and requirement reviews.</li>
-    </ul>
-   </article>
-   <article class="job">
-    <div class="hd"><h3>Clover Infotech</h3><span class="dt">Feb 2025 – May 2025</span></div>
-    <div class="rl">Software Test Engineer · Mumbai</div>
-    <ul>
-     <li>Uncovered <b>500+ critical defects</b> in banking apps through functional, API and database testing, stopping them before production.</li>
-     <li>Reduced production defect leakage by <b>30%</b> by applying structured regression testing and release validation.</li>
-     <li>Validated REST APIs with Postman and RestAssured and backend data with SQL, ensuring data accuracy and integrity.</li>
-    </ul>
-   </article>
-   <article class="job">
-    <div class="hd"><h3>Quality Kiosk · YES Bank project</h3><span class="dt">Sep 2022 – Feb 2025</span></div>
-    <div class="rl">Software QA Tester · Mumbai</div>
-    <ul>
-     <li>Automated <b>50+ regression test scripts</b> in Playwright and Katalon Studio, improving test execution efficiency by <b>35%</b>.</li>
-     <li>Tested the <b>HRIMS portal</b> (reimbursements, travel vouchers, travel history) and the <b>NEFT/RTGS fund transfer policy and transfer history</b> module through E2E, UAT, API, integration and cross-browser testing.</li>
-     <li>Managed the full defect lifecycle in JIRA, driving triage, RCA and fix validation with developers.</li>
-    </ul>
-   </article>
-  </div>
+</div></section>
+<footer id="contact" class="band foot"><div class="wrap">
+ <h2>Let's talk</h2>
+ <p>Open to Senior QA and QA Automation roles in Mumbai, Pune or remote.</p>
+ <div class="cl">
+  <a href="mailto:agraayush99@gmail.com"><b>Email</b><span>agraayush99@gmail.com</span></a>
+  <a href="tel:+917506984334"><b>Call</b><span>+91 75069 84334</span></a>
+  <a href="https://www.linkedin.com/in/aayush-agrawal-6b0763ba/"><b>LinkedIn</b><span>View my profile</span></a>
+  <a href="https://github.com/aayush1910"><b>GitHub</b><span>github.com/aayush1910</span></a>
  </div>
-</section>
-
-<style>
-#skills{background:var(--bg2)}
-.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
-.sk>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.sk h3{font-size:18px;margin-bottom:12px;color:var(--acc)}
-.cr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:40px}
-.cr>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.cr h3{font-size:20px;margin-bottom:12px}
-.cr ul{list-style:none;margin:0;padding:0}
-.cr li{padding:8px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.cr li:first-child{border-top:0}
-.cr li span{color:var(--mut)}
-</style>
-<section id="skills" class="band">
- <div class="wrap">
-  <h2>Skills &amp; tools</h2>
-  <div class="sk" id="skGrid"></div>
-  <div class="cr">
-   <div><h3>Certifications</h3><ul>
-    <li>Katalon Expert</li><li>Katalon Practitioner</li><li>Katalon Professional</li><li>Java</li><li>Manual Testing &amp; Agile with JIRA</li>
-   </ul></div>
-   <div><h3>Education</h3><ul>
-    <li><b>MBA, Operations &amp; Data Science</b><span>NMIMS · 2025 – present</span></li>
-    <li><b>BE, Computer Engineering</b><span>University of Mumbai · 2018 – 2022</span></li>
-   </ul></div>
-  </div>
- </div>
-</section>
-
-<style>
-#contact{background:var(--hot);color:#1a0c06}
-#contact h2{margin-bottom:10px}
-#contact p{max-width:60ch;margin:0 0 24px;font-size:17px}
-#contact .row{display:flex;flex-wrap:wrap;gap:12px}
-#contact .btn{background:#1a0c06;color:#fff;border-color:#1a0c06}
-#contact .btn.l{background:transparent;color:#1a0c06;border-color:#1a0c06}
-#contact .cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
-#contact .cl a,#contact .cl div{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 16px;border-radius:14px;background:rgba(26,12,6,.08);border:1.5px solid rgba(26,12,6,.25);color:#1a0c06;text-decoration:none}
-#contact .cl a:hover{background:#1a0c06;color:#fff}
-#contact .cl a:hover svg{fill:#fff}
-#contact .cl svg{width:26px;height:26px;fill:#1a0c06;flex:none}
-#contact .cl b{display:block;font-size:16px}
-#contact .cl small{display:block;font-size:14px;opacity:.75;overflow-wrap:anywhere}
-footer{padding:22px max(5vw,16px);color:var(--mut);font-size:14px;background:var(--bg)}
-</style>
-<section id="contact" class="band">
- <div class="wrap">
-  <h2>Let's talk</h2>
-  <p>Based in Mumbai, India. Open to Senior QA and QA Automation roles in Mumbai, Pune or remote. Available to join within 30 days.</p>
-  <div class="cl">
-   <a href="mailto:agraayush99@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm2.4 0 7.6 6 7.6-6H4.4zM20 6.9l-7.4 5.8a1 1 0 0 1-1.2 0L4 6.9V19h16V6.9z"/></svg><span><b>Email</b><small>agraayush99@gmail.com</small></span></a>
-   <a href="tel:+917506984334"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg><span><b>Call</b><small>+91 75069 84334</small></span></a>
-   <a href="https://www.linkedin.com/in/aayush-agrawal-6b0763ba/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span><b>LinkedIn</b><small>View my profile</small></span></a>
-   <a href="https://github.com/aayush1910"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.6-2.8 5.62-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3"/></svg><span><b>GitHub</b><small>github.com/aayush1910</small></span></a>
-  </div>
- </div>
-</section>
-<footer><div class="wrap">© Aayush Agrawal · Senior Quality Analyst</div></footer>
-
-<script>
-{
-const key=[
- {n:"InfoProfile",w:"Your Digital Identity, Simplified",d:"Replace fragmented profiles, outdated cards, and scattered links with one organised, reliable platform.",t:["Digital card sharing and networking features","Functional, UI, regression and API testing","Final pre-launch checks before public releases"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/in/app/infoprofile-digital-card/id6448977711"],["Google Play","https://play.google.com/store/apps/details?id=com.infoProfile.infoProfile"]]},
- {n:"InfoPhone",w:"Enhance Everyday Communication",d:"Make every conversation easier with secure, digital-first calling and messaging you can rely on.",t:["End-to-end encryption validation","Chat, audio and video calling flows","Call and video quality across devices"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/us/app/infophone-secure-messenger/id6743106801"],["Google Play","https://play.google.com/store/apps/details?id=com.infophone.app"]]},
- {n:"InfoDatabox",w:"Secure Cloud Storage",d:"Protect, store, and share files securely with a smart cloud storage in one reliable space.",t:["File upload, download and sharing","Storage management features","UI and API testing with Postman"],p:["Android","iOS","Web"],s:[["App Store","https://apps.apple.com/us/app/infodatabox/id6754834912"],["Google Play","https://play.google.com/store/apps/details?id=com.infodatabox.app"]]},
- {n:"InfoUniverse",w:"One Login for Every Product",d:"Single sign-on (SSO) that connects every Enso product under one secure account.",t:["Login across all connected apps","Session handling and access checks","Cross-product regression on SSO changes"],p:["Android","iOS","Web"],s:[["Website","https://infouniverse.com/"]]}
-];
-const oth=[
- {n:"InfoContracts",w:"Sign Contracts Digitally",d:"Create, sign, and store all your documents in one place for simple, easy tracking.",s:[["App Store","https://apps.apple.com/in/app/infocontracts/id6754912187"],["Google Play","https://play.google.com/store/apps/details?id=com.infocontract.app"]]},
- {n:"InfoMemo",w:"Secure Email Service Platform",d:"Smart and secure emails, labels, and custom folders in one organised space.",s:[["App Store","https://apps.apple.com/in/app/infomemo-secure-mail/id6757377301"],["Google Play","https://play.google.com/store/apps/details?id=com.infomemo.app"]]},
- {n:"InfoConverse",w:"Host Meetings Without Interruptions",d:"Schedule secure video meetings that keep you focused and productive.",s:[["App Store","https://apps.apple.com/us/app/infoconverse/id6754912381"],["Google Play","https://play.google.com/store/apps/details?id=com.infoconverse.app"]]},
- {n:"InfoQueries",w:"AI-Powered Search",d:"Access AI-powered answers with secure, private, and unbiased results.",s:[["App Store","https://apps.apple.com/us/app/infoqueries-private-ai-search/id6751334862"],["Google Play","https://play.google.com/store/apps/details?id=com.ensowebworks.infoqueries"]]}
-];
-const skills=[
- ["Automation",["Playwright","Katalon Studio","BDD","Page Object Model","Hybrid frameworks","Cross-browser testing"]],
- ["Mobile & security",["Android testing","iOS testing","Web testing","Encryption validation","Voice & video call testing","E-signature & permissions","Bug bounty"]],
- ["API & database",["Postman","RestAssured","REST APIs","JSON","SQL","Backend validation"]],
- ["Test engineering",["Functional","Regression","Integration","E2E","Smoke","UAT","Pre-launch testing","RTM","RCA"]],
- ["Languages & tools",["JavaScript","TypeScript","JIRA","Git","GitHub","Figma review"]],
- ["Ways of working",["Agile Scrum","Sprint planning","Cross-functional collaboration","Stakeholder communication","Requirement analysis"]]
-];
-const tags=a=>'<div class="tags">'+a.map(x=>'<span>'+x+'</span>').join('')+'</div>';
-document.getElementById('keyGrid').innerHTML=key.map(k=>'<article class="card key"><h3>'+k.n+'</h3><div class="hl">'+k.w+'</div><div class="what">'+k.d+'</div><div class="lbl">What I tested</div><ul>'+k.t.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+tags(k.p)+(k.s.length?'<div class="store">'+k.s.map(s=>'<a href="'+s[1]+'">'+s[0]+' ↗</a>').join('')+'</div>':'')+'</article>').join('');
-document.getElementById('otherGrid').innerHTML=oth.map(o=>'<article class="card"><h3>'+o.n+'</h3><div class="hl">'+o.w+'</div><div class="what">'+o.d+'</div><div class="store">'+o.s.map(x=>'<a href="'+x[1]+'">'+x[0]+' ↗</a>').join('')+'</div></article>').join('');
-document.getElementById('skGrid').innerHTML=skills.map(s=>'<div><h3>'+s[0]+'</h3>'+tags(s[1])+'</div>').join('');
-}
-</script>
-</body>
-</html>
+ <small>© 2026 Aayush Agrawal · Senior Quality Analyst · Mumbai, India</small>
+</div></footer>
+</body></html>
