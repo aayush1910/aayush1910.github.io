@@ -19,10 +19,11 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
 .top .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
 .brand{font:700 19px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto;white-space:nowrap}
-.links{display:flex;gap:22px;overflow-x:auto}
+.links{display:flex;gap:22px;flex:none}
 .links a{text-decoration:none;color:var(--mut);font-weight:500;font-size:15px;white-space:nowrap;padding:10px 0}
 .links a:hover{color:var(--ink)}
-@media(max-width:620px){.links{gap:14px}.links a:nth-child(2){display:none}}
+@media(max-width:620px){.top .wrap{gap:12px;min-height:58px}.brand{font-size:17px}.links{gap:16px}.links a{font-size:14px}.links a:nth-child(2){display:none}}
+@media(max-width:370px){.links a:nth-child(3){display:none}}
 
 /* hero */
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
